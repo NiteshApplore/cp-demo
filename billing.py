@@ -8,19 +8,23 @@ def calculate_subtotal(items):
 
 
 def calculate_tax(amount):
-    return amount * 0.05
+    return amount * 0.18
 
 
 def apply_discount(amount):
+    if amount > 200:
+        return amount * 0.9
     return amount
 
 
 def shipping_cost(amount):
+    if amount > 300:
+        return 0
     return 50
 
 
 def format_price(amount):
-    return "Rs " + str(amount)
+    return "Rs " + format(amount, ",.2f")
 
 
 def calculate_total(items):
@@ -31,7 +35,7 @@ def calculate_total(items):
 
 
 def print_bill(items):
-    print("----- BILL -----")
+    print("===== MY SHOP BILL =====")
     for item in items:
         print(item["name"], "x", item["qty"])
     print("Total:", format_price(calculate_total(items)))
