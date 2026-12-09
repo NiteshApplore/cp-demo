@@ -15,3 +15,7 @@ def apply_discount(amount):
 
 def shipping_cost(amount):
     return 50
+
+
+def format_price(amount):
+    return "Rs " + str(amount)
