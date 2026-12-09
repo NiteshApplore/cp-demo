@@ -33,3 +33,10 @@ def print_bill(items):
     for item in items:
         print(item["name"], "x", item["qty"])
     print("Total:", format_price(calculate_total(items)))
+
+
+cart = [
+    {"name": "Pen", "price": 10, "qty": 5},
+    {"name": "Notebook", "price": 60, "qty": 3},
+]
+print_bill(cart)
