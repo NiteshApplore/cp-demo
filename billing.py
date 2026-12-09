@@ -11,3 +11,7 @@ def calculate_tax(amount):
 
 def apply_discount(amount):
     return amount
+
+
+def shipping_cost(amount):
+    return 50
