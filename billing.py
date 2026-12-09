@@ -18,6 +18,8 @@ def apply_discount(amount):
 
 
 def shipping_cost(amount):
+    if amount > 300:
+        return 0
     return 50
 
 
