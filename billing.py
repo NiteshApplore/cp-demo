@@ -19,3 +19,10 @@ def shipping_cost(amount):
 
 def format_price(amount):
     return "Rs " + str(amount)
+
+
+def calculate_total(items):
+    subtotal = calculate_subtotal(items)
+    discounted = apply_discount(subtotal)
+    tax = calculate_tax(discounted)
+    return discounted + tax + shipping_cost(discounted)
