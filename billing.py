@@ -20,7 +20,7 @@ def shipping_cost(amount):
 
 
 def format_price(amount):
-    return "Rs " + str(amount)
+    return "Rs " + format(amount, ",.2f")
 
 
 def calculate_total(items):
