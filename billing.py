@@ -8,7 +8,7 @@ def calculate_subtotal(items):
 
 
 def calculate_tax(amount):
-    return amount * 0.05
+    return amount * 0.18
 
 
 def apply_discount(amount):
