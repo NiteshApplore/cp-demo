@@ -26,3 +26,10 @@ def calculate_total(items):
     discounted = apply_discount(subtotal)
     tax = calculate_tax(discounted)
     return discounted + tax + shipping_cost(discounted)
+
+
+def print_bill(items):
+    print("----- BILL -----")
+    for item in items:
+        print(item["name"], "x", item["qty"])
+    print("Total:", format_price(calculate_total(items)))
