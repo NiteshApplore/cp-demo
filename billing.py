@@ -12,6 +12,8 @@ def calculate_tax(amount):
 
 
 def apply_discount(amount):
+    if amount > 200:
+        return amount * 0.9
     return amount
 
 
