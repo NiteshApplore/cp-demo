@@ -35,7 +35,7 @@ def calculate_total(items):
 
 
 def print_bill(items):
-    print("----- BILL -----")
+    print("===== MY SHOP BILL =====")
     for item in items:
         print(item["name"], "x", item["qty"])
     print("Total:", format_price(calculate_total(items)))
